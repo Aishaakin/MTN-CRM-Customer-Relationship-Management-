@@ -34,10 +34,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             header("Location: dashboard.php");
             exit();
         } else {
-            $login_error = "Invalid username or password.";
+            $login_error = "Invalid username or password";
         }
-    } else {
-        $login_error = "Invalid username or password.";
     }
     $stmt->close();
 }
@@ -61,7 +59,7 @@ $conn->close();
             theme: {
                 extend: {
                     colors: {
-                        "primary": "#FF0000", /* MTN Red */
+                        "primary": "#fff200ff", /* MTN Red */
                         "secondary": "#FFCC00", /* MTN Yellow */
                         "background-light": "#f6f7f8",
                         "background-dark": "#101c22",
@@ -90,7 +88,7 @@ $conn->close();
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
         .login-container {
-            background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%);
+            background: linear-gradient(135deg, #ffff00ff 0%, #ffff00ff 100%);
         }
         .mtn-pattern {
             background-image: radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
@@ -186,7 +184,7 @@ $conn->close();
                     © 2025 Aisha MTN CRM Nigeria. All rights reserved.
                 </p>
                 <p class="text-xs text-muted-foreground-light dark:text-muted-foreground-dark mt-1">
-                    Secure Customer Relationship Management System
+                    Customer Relationship Managment System
                 </p>
             </div>
         </div>

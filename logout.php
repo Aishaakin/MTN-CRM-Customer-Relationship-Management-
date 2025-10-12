@@ -88,7 +88,7 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'User';
                 Yes, Logout
             </button>
             <button type="submit" name="cancel_logout" value="cancel" 
-                    class="flex-1 px-4 py-2 text-sm font-medium text-foreground-light dark:text-foreground-dark bg-background-light dark:bg-background-dark rounded-lg hover:bg-opacity-80 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 dark:focus:ring-offset-background-dark transition-colors">
+    class="flex-1 px-4 py-2 text-sm font-medium text-foreground-light dark:text-foreground-dark bg-background-light dark:bg-background-dark rounded-lg hover:bg-opacity-80 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-400 dark:focus:ring-offset-background-dark transition-colors">
                 Cancel
             </button>
         </form>

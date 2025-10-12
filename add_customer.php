@@ -139,10 +139,7 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'Admin';
                 <span class="material-symbols-outlined">group</span>
                 Customers
             </a>
-            <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="#">
-                <span class="material-symbols-outlined">assignment</span>
-                Plan Management
-            </a>
+            
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="log_interaction.php">
                 <span class="material-symbols-outlined">history_edu</span>
                 Log Interaction
@@ -297,24 +294,6 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'Admin';
                     </div>
                 </form>
             </div>
-
-            <!-- Form Tips -->
-            <div class="mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-lg p-4">
-                <div class="flex items-start gap-3">
-                    <span class="material-symbols-outlined text-blue-500 mt-0.5">info</span>
-                    <div>
-                        <h4 class="text-sm font-medium text-blue-800 dark:text-blue-300 mb-1">Quick Tips</h4>
-                        <ul class="text-sm text-blue-700 dark:text-blue-400 space-y-1">
-                            <li>• Phone numbers must be unique for each customer</li>
-                            <li>• Customers can be activated or deactivated at any time</li>
-                            <li>• Plan assignment can be updated later if needed</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-</div>
 
 <?php $conn->close(); ?>
 </body>

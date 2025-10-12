@@ -7,6 +7,12 @@ if(!isset($_SESSION['user_id'])) {
 
 include 'db_connection.php';
 
+// Check for success message from save_interaction.php
+if (isset($_GET['message']) && isset($_GET['type'])) {
+    $alert_message = urldecode($_GET['message']);
+    $alert_type = $_GET['type'];
+}
+
 // Get the customer ID from the URL
 $customer_id = $_GET['id'];
 
@@ -106,10 +112,6 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'Admin';
                 <span class="material-symbols-outlined">group</span>
                 Customers
             </a>
-            <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="#">
-                <span class="material-symbols-outlined">assignment</span>
-                Plan Management
-            </a>
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="log_interaction.php">
                 <span class="material-symbols-outlined">history_edu</span>
                 Log Interaction
@@ -154,6 +156,23 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'Admin';
                 </a>
             </div>
         </div>
+
+        <!-- Success/Error Message Display -->
+        <?php if (isset($alert_message) && isset($alert_type)): ?>
+            <div class="mb-6 p-4 rounded-lg <?php echo $alert_type === 'success' ? 'bg-green-50 border border-green-200 text-green-800' : 'bg-red-50 border border-red-200 text-red-800'; ?>">
+                <div class="flex items-center">
+                    <span class="material-symbols-outlined mr-3">
+                        <?php echo $alert_type === 'success' ? 'check_circle' : 'error'; ?>
+                    </span>
+                    <div>
+                        <p class="font-medium">
+                            <?php echo $alert_type === 'success' ? 'Success!' : 'Error!'; ?>
+                        </p>
+                        <p class="text-sm mt-1"><?php echo htmlspecialchars($alert_message); ?></p>
+                    </div>
+                </div>
+            </div>
+        <?php endif; ?>
 
         <?php if ($customer): ?>
         <!-- Customer Profile -->

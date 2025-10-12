@@ -74,7 +74,7 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'user';
           theme: {
             extend: {
               colors: {
-                "primary": "#FF0000", /* MTN Red */
+                "primary": "#FF0000", /* red colour for the MTN */
                 "background-light": "#f6f7f8",
                 "background-dark": "#101c22",
                 "foreground-light": "#0d171b",
@@ -85,6 +85,7 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'user';
                 "border-dark": "#2a3b47",
                 "muted-foreground-light": "#64748b",
                 "muted-foreground-dark": "#94a3b8",
+                "brand": "#f3e013ff",
               },
               fontFamily: {
                 "display": ["Inter"]
@@ -105,10 +106,10 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'user';
 </head>
 <body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
 <div class="flex min-h-screen">
-    <!-- Sidebar -->
+    <!-- sidebar -->
     <aside class="w-64 bg-card-light dark:bg-card-dark border-r border-border-light dark:border-border-dark flex flex-col">
         <div class="p-6 flex items-center gap-3">
-            <div class="p-2 bg-primary rounded-lg text-white">
+            <div class="p-2 bg-brand rounded-lg text-grey">
                 <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12 6.253v11.494m-9-5.747h18" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg>
@@ -121,15 +122,19 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'user';
                 Dashboard
             </a>
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="view_customers.php">
+                <span class="material-symbols-outlined">group</span>
                 Customer Management
             </a>
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="add_customer.php">
+                      <span class="material-symbols-outlined">group</span>
                 Add Customer
             </a>
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="log_interaction.php">
+                <span class="material-symbols-outlined">history_edu</span>
                 Log Interaction
             </a>
-            <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="reporting.php">
+           <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="reporting.php">
+                <span class="material-symbols-outlined">bar_chart</span>
                 Reporting
             </a>
         </nav>
@@ -148,6 +153,8 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'user';
             </div>
         </div>
     </aside>
+
+    <!-- end of sidebar -->
 
     <!-- Main Content -->
     <main class="flex-1 p-8">

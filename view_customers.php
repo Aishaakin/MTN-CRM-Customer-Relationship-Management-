@@ -96,10 +96,6 @@ $full_name = isset($_SESSION['full_name']) ? $_SESSION['full_name'] : 'Admin';
                 <span class="material-symbols-outlined">group</span>
                 Customers
             </a>
-            <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="#">
-                <span class="material-symbols-outlined">assignment</span>
-                Plan Management
-            </a>
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="log_interaction.php">
                 <span class="material-symbols-outlined">history_edu</span>
                 Log Interaction

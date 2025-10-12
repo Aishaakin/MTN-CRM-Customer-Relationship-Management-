@@ -74,7 +74,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           theme: {
             extend: {
               colors: {
-                "primary": "#e33718ff", /* MTN Red */
+                "primary": "#FF0000", /* MTN Red */
                 "background-light": "#f6f7f8",
                 "background-dark": "#101c22",
                 "foreground-light": "#0d171b",
@@ -108,7 +108,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <!-- Sidebar -->
     <aside class="w-64 bg-card-light dark:bg-card-dark border-r border-border-light dark:border-border-dark flex flex-col">
         <div class="p-6 flex items-center gap-3">
-            <div class="p-2 bg-primary rounded-lg text-white">
+            <div class="p-2 bg-brand rounded-lg text-grey">
                 <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12 6.253v11.494m-9-5.747h18" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg>
@@ -125,9 +125,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 text-primary font-medium" href="log_interaction.php">
                 Log Interactions
             </a>
-            <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="view_customer.php">
-                View Customer
-            </a>
+          
             <a class="flex items-center gap-3 px-4 py-2 rounded-lg text-muted-foreground-light dark:text-muted-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 font-medium" href="reporting.php">
                 Reporting
             </a>
